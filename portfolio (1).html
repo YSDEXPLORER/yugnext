@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shourya Singh | Portfolio</title>
+  <style>
+    /* Colours: change these 3 lines to restyle the whole page */
+    :root { --bg: #f4f7f8; --text: #1b2a30; --accent: #0f766e; }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; background: var(--bg); color: var(--text); }
+    a { color: var(--accent); }
+
+    /* Top menu */
+    header { background: var(--accent); padding: 14px 20px; display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: space-between; }
+    header strong { color: #fff; font-size: 1.2rem; }
+    nav a { color: #fff; text-decoration: none; margin-right: 14px; }
+
+    /* Sections */
+    section { max-width: 800px; margin: auto; padding: 40px 20px; }
+    h1 { font-size: 2.2rem; margin: 0 0 10px; }
+    h2 { border-bottom: 3px solid var(--accent); display: inline-block; padding-bottom: 4px; }
+
+    /* Skills and project boxes */
+    .box { background: #fff; border: 1px solid #d5dde0; border-radius: 8px; padding: 16px; margin-bottom: 14px; }
+    .box h3 { margin: 0 0 6px; }
+    .tags span { display: inline-block; background: #d9efec; border-radius: 20px; padding: 4px 14px; margin: 4px 6px 4px 0; }
+
+    footer { text-align: center; padding: 20px; background: #e3eaec; }
+
+    /* Phones: stack the menu */
+    @media (max-width: 600px) { h1 { font-size: 1.7rem; } }
+  </style>
+</head>
+<body>
+
+  <header>
+    <strong>Shourya Singh</strong>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <h1>Hi, I'm Shourya Singh</h1>
+    <p>I'm a 1st year student from Manit Bhopal, learning web and app development.</p>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a beginner developer of Manit Bhopal. I enjoy building things and learning new skills.
+      Right now I am learning HTML, CSS, JavaScript and React Native.
+      I want to grow as a developer by working on real projects with a team.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills I'm Learning</h2>
+    <div class="tags">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>React Native</span>
+      <span>Git &amp; GitHub</span>
+    </div>
+    <!-- Only keep skills you really have started learning -->
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="box">
+      <h3>This Portfolio Website</h3>
+      <p>A simple, responsive portfolio built with HTML and CSS. It works on phones and computers.</p>
+      <a href="https://github.com/YSDEXPLORER/yugnext">View code</a>
+    </div>
+
+    <div class="box">
+      <h3>Calculator App</h3>
+      <p>A calculator for Android built with React Native. It does add, subtract, multiply and divide.</p>
+      <a href="https://github.com/YSDEXPLORER/yugnext">View code</a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:shouryasingh292@gmail.com">shouryasingh292@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/YSDEXPLORER/yugnext">github.com/YSDEXPLORER/yugnext</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/shourya-singh-702566219/">linkedin.com/in/Shourya Singh</a></p>
+  </section>
+
+  <footer>&copy; 2026 Shourya</footer>
+
+</body>
+</html>
